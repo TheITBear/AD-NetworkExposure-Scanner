@@ -1,0 +1,1 @@
+# Placeholder for full AD-NetworkExposure-Scanner.ps1 script (see ChatGPT conversation for full source).
